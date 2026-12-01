@@ -97,11 +97,11 @@ function ResearchIdeas({ apply }: { apply: (topic: string) => void }) {
 }
 
 export function OpenResearchCall() {
-    const { t } = useLanguage();
+    const { t, locale } = useLanguage();
     const [topic, setTopic] = useState<string | null>(null);
     const c = (key: string) => t(`research.call.${key}`);
     return (
-        <div className={`${styles.page} ${styles.callPage}`}>
+        <div className={`${styles.page} ${styles.callPage}`} lang={locale === "BR" ? "pt-BR" : "en"}>
             <ResearchHero illustrated title={c("title")} description={c("desc")}>
                 <ResearchCTA onClick={() => setTopic("own")}>{c("apply")}</ResearchCTA>
                 <Link className={styles.secondary} href="#research-ideas">{c("browse")} <span aria-hidden="true">↓</span></Link>

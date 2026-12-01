@@ -7,10 +7,11 @@ import { ProjectCard, ResearchCard, ResearchCTA, ResearchHero, ResearchLink, Sec
 import styles from "./research.module.css";
 
 export function ResearchLanding() {
-    const { t } = useLanguage();
+    const { t, locale } = useLanguage();
+    const titleEnd = t("research.landing.titleEnd");
     return (
-        <div className={styles.page}>
-            <ResearchHero illustrated title={<>{t("research.landing.titleStart")} <span>{t("research.landing.titleAccent")}</span><br className="hidden sm:block" /> {t("research.landing.titleEnd")}</>} description={t("research.landing.desc")}>
+        <div className={styles.page} lang={locale === "BR" ? "pt-BR" : "en"}>
+            <ResearchHero illustrated title={<>{t("research.landing.titleStart")} <span>{t("research.landing.titleAccent")}</span>{titleEnd && <><br className="hidden sm:block" /> {titleEnd}</>}</>} description={t("research.landing.desc")}>
                 <ResearchCTA href={researchCall}>{t("research.landing.openCall")}</ResearchCTA>
                 <Link className={styles.secondary} href="/funding">{t("research.landing.support")} <span aria-hidden="true">↗</span></Link>
             </ResearchHero>
@@ -71,12 +72,12 @@ export function ResearchLanding() {
 }
 
 export function UnitPage({ area, peopleDirectory }: { area: Area; peopleDirectory: boolean }) {
-    const { t } = useLanguage();
+    const { t, locale } = useLanguage();
     const prefix = `research.areas.${area}`;
     const focusKeys = ["focus1", "focus2", "focus3", "focus4"];
     const isQuantum = area === "quantum";
     return (
-        <div className={`${styles.page} ${styles.unitPage}`}>
+        <div className={`${styles.page} ${styles.unitPage}`} lang={locale === "BR" ? "pt-BR" : "en"}>
             <ResearchHero title={t(`${prefix}.title`)} description={t(`${prefix}.desc`)}>
                 <span className={styles.pill}>{t(isQuantum ? "research.landing.program" : "research.unit.label")}</span>
                 {focusKeys.slice(0, 2).map(key => <Link key={key} className={styles.pill} href="#technical-focus">{t(`${prefix}.${key}`)}</Link>)}
@@ -130,9 +131,9 @@ const fundingPaths = {
 } as const;
 
 export function FundingPage() {
-    const { t } = useLanguage();
+    const { t, locale } = useLanguage();
     return (
-        <div className={styles.page}>
+        <div className={styles.page} lang={locale === "BR" ? "pt-BR" : "en"}>
             <ResearchHero title={<>{t("research.funding.titleStart")}<br className="hidden sm:block" /> <span>{t("research.funding.titleAccent")}</span></>} description={t("research.funding.desc")} />
             <section className={styles.section}>
                 <SectionHeading title={t("research.funding.paths")} caption={t("research.funding.pathsDesc")} />
