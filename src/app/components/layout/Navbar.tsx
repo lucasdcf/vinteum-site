@@ -38,11 +38,13 @@ export function Navbar() {
                         onClick={() => setIsMenuOpen(true)}
                         className="flex items-center gap-2 text-foreground hover:text-primary transition-colors font-space-mono text-sm cursor-pointer"
                         aria-label={t("nav.openMenu")}
+                        aria-haspopup="dialog"
+                        aria-expanded={isMenuOpen}
                     >
                         <span>{t("nav.menu")}</span>
                         <Image
                             src="/assets/icons/system/menu.svg"
-                            alt="Menu"
+                            alt=""
                             width={20}
                             height={20}
                         />

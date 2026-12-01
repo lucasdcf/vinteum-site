@@ -12,6 +12,13 @@ const STATIC_ROUTES: {
 }[] = [
     { path: "/", changeFrequency: "weekly", priority: 1 },
     { path: "/oranje", changeFrequency: "yearly", priority: 0.6 },
+    { path: "/rd", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/funding", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/rd/open-research-call", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/rd/security-testing", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/rd/protocol-infrastructure", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/rd/network-privacy", changeFrequency: "monthly", priority: 0.8 },
+    { path: "/rd/post-quantum", changeFrequency: "monthly", priority: 0.8 },
     { path: "/about", changeFrequency: "monthly", priority: 0.9 },
     { path: "/blog", changeFrequency: "daily", priority: 0.8 },
     { path: "/programs/grants", changeFrequency: "monthly", priority: 0.8 },

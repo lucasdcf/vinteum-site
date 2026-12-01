@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300">
+  <defs>
+    <linearGradient id="edge"><stop stop-color="#5ff39d" stop-opacity="0"/><stop offset=".24" stop-color="#a9ffd0"/><stop offset=".48" stop-color="#efdc7e"/><stop offset=".74" stop-color="#5bdf89"/><stop offset="1" stop-color="#5ff39d" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="17"/></filter>
+    <path id="arc" d="M0 205Q531 -93 1120 171"/>
+  </defs>
+  <g fill="none" stroke="url(#edge)">
+    <use href="#arc" opacity=".66" stroke-width="38" filter="url(#glow)"/>
+    <use href="#arc" opacity=".8" stroke-width="2"/>
+  </g>
+</svg>

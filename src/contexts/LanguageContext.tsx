@@ -61,6 +61,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
         startTransition(() => setLocaleState(detectLocale(pathname)));
     }, [pathname]);
 
+    useEffect(() => {
+        document.documentElement.lang = locale === "BR" ? "pt-BR" : "en";
+    }, [locale]);
+
     const setLocale = useCallback((next: Locale) => {
         try {
             localStorage.setItem(STORAGE_KEY, next);

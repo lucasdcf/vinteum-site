@@ -186,6 +186,8 @@ export function Footer({ newsletters }: FooterProps) {
                             <div>
                                 <ul className="space-y-3">
                                     <li><Link href="/" className="text-foreground hover:text-primary transition-colors text-lg">{t("footer.home.title")}</Link></li>
+                                    <li><Link href="/rd" className="text-foreground hover:text-primary transition-colors text-lg">{t("menu.research")}</Link></li>
+                                    <li><Link href="/funding" className="text-foreground hover:text-primary transition-colors text-lg">{t("menu.funding")}</Link></li>
                                     <li><Link href="/about" className="text-foreground hover:text-primary transition-colors text-lg">{t("footer.home.about")}</Link></li>
                                     <li><Link href="/about#supporters" className="text-foreground hover:text-primary transition-colors text-lg">{t("footer.home.supporters")}</Link></li>
                                     <li>
@@ -247,6 +249,10 @@ export function Footer({ newsletters }: FooterProps) {
                     <Link href="/" className="hover:opacity-80 transition-opacity">
                         <Image src="/assets/logos/vinteum.svg" alt="Vinteum" width={120} height={32} priority />
                     </Link>
+                    <nav className="flex gap-4">
+                        <Link href="/rd" className="hover:text-primary">{t("menu.research")}</Link>
+                        <Link href="/funding" className="hover:text-primary">{t("menu.funding")}</Link>
+                    </nav>
                     <div className="w-full">
                         {newsletterBox}
                     </div>

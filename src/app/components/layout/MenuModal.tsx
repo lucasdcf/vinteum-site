@@ -1,24 +1,31 @@
 "use client";
 
-import { Fragment, useCallback, useEffect, useState } from "react";
+import { Fragment, useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useLanguage } from "@/contexts/LanguageContext";
 
-type Submenu = "programs" | "community" | null;
+import { areaHref, areas, researchCall } from "@/content/research";
+
+type Submenu = keyof typeof submenuItems | null;
 
 interface MenuModalProps {
     isOpen: boolean;
     onClose: () => void;
 }
 
-// Offset for each submenu: index * item-height (2.5rem * 1.15 line-height + 0.5rem py ≈ 3.375rem)
-// programs = index 3 → 3 * 3.375 = 10.125rem
-// community = index 4 → 4 * 3.375 = 13.5rem
+// Place each desktop submenu beside its trigger, keeping the full list in view.
 const submenuOffsetClass: Record<string, string> = {
     programs: "lg:pt-[10.125rem]",
     community: "lg:pt-[13.5rem]",
+    research: "lg:pt-[6.75rem]",
 };
+
+const researchLinks = [
+    { key: "researchItems.overview", href: "/rd" },
+    ...areas.map(area => ({ key: `researchItems.${area}`, href: areaHref(area) })),
+    { key: "researchItems.call", href: researchCall },
+];
 
 const programsLinks = [
     { key: "programsItems.mastering", href: "/programs/mastering-seminars" },
@@ -33,12 +40,16 @@ const communityLinks = [
     { key: "communityItems.hackerhouse", href: "https://casa21.vinteum.org/" },
 ];
 
+const submenuItems = { research: researchLinks, programs: programsLinks, community: communityLinks };
+
 const mainItems = [
     { key: "home", href: "/", hasSubmenu: false },
     { key: "about", href: "/about", hasSubmenu: false },
     { key: "supporters", href: "/about#supporters", hasSubmenu: false },
     { key: "programs", href: null, hasSubmenu: true, submenu: "programs" as const },
     { key: "community", href: null, hasSubmenu: true, submenu: "community" as const },
+    { key: "research", href: null, hasSubmenu: true, submenu: "research" as const },
+    { key: "funding", href: "/funding", hasSubmenu: false },
     { key: "blog", href: "/blog", hasSubmenu: false },
     { key: "contact", href: "/contact", hasSubmenu: false },
     { key: "donate", href: "/donate", hasSubmenu: false },
@@ -47,6 +58,8 @@ const mainItems = [
 export function MenuModal({ isOpen, onClose }: MenuModalProps) {
     const { t } = useLanguage();
     const pathname = usePathname();
+    const dialog = useRef<HTMLDialogElement>(null);
+    const closeButton = useRef<HTMLButtonElement>(null);
     const [activeSubmenu, setActiveSubmenu] = useState<Submenu>(null);
 
     const handleClose = useCallback(() => {
@@ -55,37 +68,39 @@ export function MenuModal({ isOpen, onClose }: MenuModalProps) {
     }, [onClose]);
 
     useEffect(() => {
-        if (isOpen) {
-            document.body.style.overflow = "hidden";
-        } else {
-            document.body.style.overflow = "";
-        }
-        return () => { document.body.style.overflow = ""; };
-    }, [isOpen]);
-
-    useEffect(() => {
-        const handleKey = (e: KeyboardEvent) => {
-            if (e.key === "Escape") handleClose();
+        const element = dialog.current;
+        if (!isOpen || !element) return;
+        const previousOverflow = document.body.style.overflow;
+        const trigger = document.activeElement;
+        element.showModal();
+        closeButton.current?.focus();
+        document.body.style.overflow = "hidden";
+        return () => {
+            element.close();
+            document.body.style.overflow = previousOverflow;
+            if (trigger instanceof HTMLElement) trigger.focus();
         };
-        window.addEventListener("keydown", handleKey);
-        return () => window.removeEventListener("keydown", handleKey);
-    }, [handleClose]);
+    }, [isOpen]);
 
     const isActive = (href: string) => pathname === href;
 
-    const submenuLinks = activeSubmenu === "programs" ? programsLinks : communityLinks;
+    const submenuLinks = activeSubmenu ? submenuItems[activeSubmenu] : [];
 
     if (!isOpen) return null;
 
     return (
-        <div
-            className="fixed inset-0 z-[60] bg-background/80 backdrop-blur-xl"
-            role="dialog"
-            aria-modal="true"
-            aria-label={t("nav.openMenu")}
+        <dialog
+            ref={dialog}
+            className="fixed inset-0 m-0 h-full max-h-none w-full max-w-none bg-background/80 text-foreground backdrop-blur-xl backdrop:bg-background/30"
+            aria-label={t("nav.menu")}
+            onCancel={(event) => {
+                event.preventDefault();
+                handleClose();
+            }}
         >
             <div className="max-w-7xl mx-auto px-8 md:px-14 lg:px-20 pt-6">
                 <button
+                    ref={closeButton}
                     onClick={handleClose}
                     className="flex items-center gap-1.5 px-4 py-2 rounded-full border border-foreground/30 text-foreground font-space-mono text-sm hover:border-primary hover:text-primary transition-colors cursor-pointer"
                     aria-label={t("nav.closeMenu")}
@@ -95,7 +110,7 @@ export function MenuModal({ isOpen, onClose }: MenuModalProps) {
                 </button>
             </div>
 
-            <div className="max-w-7xl mx-auto px-8 md:px-14 lg:px-20 pt-6 lg:pt-10 flex flex-col lg:flex-row gap-6 lg:gap-24 overflow-y-auto max-h-[calc(100vh-7rem)]">
+            <div className="max-w-7xl mx-auto px-8 md:px-14 lg:px-20 pt-6 lg:pt-10 flex flex-col lg:flex-row gap-6 lg:gap-24 overflow-y-auto max-h-[calc(100dvh-6rem)]">
                 {/* Left — Main items */}
                 <nav className="flex flex-col">
                     {mainItems.map((item) => {
@@ -104,18 +119,19 @@ export function MenuModal({ isOpen, onClose }: MenuModalProps) {
                             ? isActive(item.href)
                             : activeSubmenu === item.submenu;
 
-                        if (item.hasSubmenu) {
+                        if (item.submenu) {
                             const isExpanded = activeSubmenu === item.submenu;
-                            const subLinks = item.submenu === "programs" ? programsLinks : communityLinks;
+                            const subLinks = submenuItems[item.submenu];
                             return (
                                 <Fragment key={item.key}>
                                     <button
+                                        aria-expanded={isExpanded}
                                         onClick={() =>
                                             setActiveSubmenu(isExpanded ? null : (item.submenu ?? null))
                                         }
                                         className={`py-2.5 lg:py-0 lg:h-[3.375rem] flex items-center gap-3 font-space-mono text-left text-xl lg:text-[2.5rem] leading-[1.15] transition-colors cursor-pointer ${active
                                             ? "text-foreground font-bold"
-                                            : "text-foreground/40 hover:text-foreground/80"
+                                            : "text-foreground/70 hover:text-foreground"
                                             }`}
                                     >
                                         {label}
@@ -160,7 +176,7 @@ export function MenuModal({ isOpen, onClose }: MenuModalProps) {
                                 rel={external ? "noopener noreferrer" : undefined}
                                 className={`py-2.5 lg:py-0 lg:h-[3.375rem] flex items-center font-space-mono text-xl lg:text-[2.5rem] leading-[1.15] transition-colors ${active
                                     ? "text-primary underline underline-offset-4 decoration-primary"
-                                    : "text-foreground/40 hover:text-foreground/80"
+                                    : "text-foreground/70 hover:text-foreground"
                                     }`}
                             >
                                 {label}
@@ -193,6 +209,6 @@ export function MenuModal({ isOpen, onClose }: MenuModalProps) {
                     </nav>
                 )}
             </div>
-        </div>
+        </dialog>
     );
 }

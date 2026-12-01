@@ -15,6 +15,16 @@
         "text": "A Vinteum existe para ajudar a tornar essa visão uma realidade. Somos um centro sem fins lucrativos de pesquisa e desenvolvimento em Bitcoin, focado em apoiar desenvolvedores no Brasil. Treinamos, mentoramos e financiamos colaboradores para trabalharem no Bitcoin Core, na Lightning Network e em outras infraestruturas críticas — fortalecendo uma comunidade de desenvolvedores de Bitcoin desde a base e criando um pipeline sustentável de contribuidores open-source para o futuro."
     },
     "menu": {
+        "research": "P&D",
+        "funding": "Financiamento",
+        "researchItems": {
+            "overview": "Pesquisa e desenvolvimento",
+            "call": "Chamada aberta de pesquisa da Vinteum",
+            "security": "Segurança e testes",
+            "protocol": "Protocolo e infraestrutura",
+            "network": "Rede e privacidade",
+            "quantum": "Segurança pós-quântica"
+        },
         "close": "fechar",
         "home": "Home",
         "about": "Sobre",
@@ -803,5 +813,325 @@
       "whatsapp": "Falar pelo WhatsApp",
       "whatsappMessage": "Olá! Conheci a Vinteum no Oranje Summit e gostaria de saber como apoiar o trabalho de vocês.",
       "donate": "Fazer uma doação"
-  }
+  },
+    "research": {
+        "landing": {
+            "titleStart": "Pesquisa e desenvolvimento para o",
+            "titleAccent": "Bitcoin",
+            "titleEnd": "",
+            "openCall": "Chamada aberta de pesquisa",
+            "title": "Pesquisa e desenvolvimento para o Bitcoin",
+            "desc": "Combinamos trabalho contínuo de engenharia e pesquisa para fortalecer a segurança, a infraestrutura, a privacidade e a resiliência do Bitcoin no longo prazo.",
+            "support": "Como apoiamos contribuidores",
+            "unitsLabel": "Unidades técnicas",
+            "unitsTitle": "Trabalho técnico contínuo",
+            "unitsDesc": "Nossas unidades reúnem contribuidores em torno de atribuições técnicas de longo prazo e prioridades compartilhadas. A pesquisa faz parte do trabalho de todas elas.",
+            "unitLink": "Conheça a unidade",
+            "program": "Programa de pesquisa",
+            "programTitle": "Pesquisa entre disciplinas",
+            "quantumTitle": "Preparando o Bitcoin para o futuro.",
+            "quantumDesc": "Um programa que conecta a pesquisa acadêmica em criptografia à engenharia do Bitcoin e investiga esquemas de assinatura, estado das carteiras, migração e limitações práticas.",
+            "quantumLink": "Conheça o programa de pesquisa",
+            "diagramLabel": "Pesquisa em todas as áreas",
+            "diagramTitle": "A pesquisa orienta o desenvolvimento.",
+            "diagramDesc": "A pesquisa ajuda nossas unidades técnicas a formular perguntas, avaliar compromissos, planejar experimentos e dialogar com especialistas da academia. A engenharia oferece problemas reais, implementações e evidências reprodutíveis.",
+            "research": "Pesquisa",
+            "methods": "Métodos · perguntas · experimentos · intercâmbio acadêmico",
+            "workTitle": "O que desenvolvemos",
+            "workDesc": "Exemplos do nosso trabalho técnico em andamento. A página de cada área detalha seus projetos, métodos e contribuições.",
+            "workLink": "Veja o trabalho",
+            "callTitle": "Tem uma pergunta de pesquisa?",
+            "callDesc": "Estudantes e futuros estudantes de universidades brasileiras podem apresentar propostas o ano todo.",
+            "callLink": "Conheça a chamada aberta"
+        },
+        "unit": {
+            "peopleFallbackDesc": "Conheça as pessoas por trás da pesquisa e da engenharia da Vinteum.",
+            "label": "Unidade técnica",
+            "focus": "Em que trabalhamos",
+            "shared": "Nosso trabalho pode resultar em software, protótipos, revisões, benchmarks, métodos e resultados de pesquisa. Essas atividades se complementam ao longo da pesquisa e do desenvolvimento.",
+            "work": "Trabalhos selecionados",
+            "workDesc": "Conheça projetos e linhas de trabalho, com referências quando disponíveis.",
+            "people": "Pessoas",
+            "peopleDesc": "Conheça a equipe, os fellows, os bolsistas e os colaboradores no diretório de contribuidores da Vinteum.",
+            "peopleLink": "Conheça as pessoas",
+            "peopleFallback": "Conheça a equipe da Vinteum",
+            "collaboration": "Colaborações acadêmicas",
+            "collabDesc": "Colaborações acadêmicas no programa de pesquisa pós-quântica.",
+            "brazil": "Brasil",
+            "reference": "Ver projeto"
+        },
+        "institutions": {
+            "usp": {
+                "title": "Universidade de São Paulo",
+                "desc": "Pesquisadores que colaboram em criptografia pós-quântica e suas implicações práticas para o Bitcoin."
+            },
+            "unicamp": {
+                "title": "Universidade Estadual de Campinas",
+                "desc": "Colaboração acadêmica que aproxima pesquisa em criptografia, avaliação técnica e engenharia do Bitcoin."
+            }
+        },
+        "funding": {
+            "titleStart": "Apoio a quem contribui com o",
+            "titleAccent": "Bitcoin.",
+            "title": "Apoio a quem contribui com o Bitcoin.",
+            "desc": "Financiamos contribuidores de código aberto e pesquisadores acadêmicos com modalidades de apoio que consideram seus objetivos e nossas prioridades técnicas.",
+            "paths": "Modalidades de apoio",
+            "pathsDesc": "Fellowships, grants e bolsas de pesquisa têm objetivos complementares.",
+            "fellowship": {
+                "title": "Fellowships",
+                "desc": "Tempo e apoio para novos contribuidores explorarem o desenvolvimento aberto do Bitcoin, aprimorarem seu julgamento técnico, encontrarem colaboradores e construírem um histórico de contribuições.",
+                "more": "Ajudamos os fellows a se prepararem para oportunidades de longo prazo em todo o ecossistema, inclusive grants de outras organizações.",
+                "cta": "Candidate-se ao fellowship"
+            },
+            "grants": {
+                "title": "Grants",
+                "desc": "Financiamento de longo prazo para contribuidores de código aberto que trabalham em uma agenda comum de pesquisa e desenvolvimento para o Bitcoin.",
+                "more": "Os beneficiários definem prioridades em conjunto, revisam o trabalho uns dos outros e colaboram em diferentes projetos.",
+                "cta": "Conheça o programa de grants"
+            },
+            "scholarships": {
+                "title": "Bolsas de pesquisa",
+                "desc": "Apoio à pesquisa de graduação, mestrado e doutorado em universidades brasileiras, em áreas ligadas à agenda de P&D da Vinteum.",
+                "more": "Estudantes podem se candidatar antes da matrícula. A concessão da bolsa depende da confirmação da matrícula em um programa elegível.",
+                "cta": "Conheça a chamada aberta"
+            }
+        },
+        "areas": {
+            "security": {
+                "title": "Segurança e testes",
+                "desc": "Melhoramos a segurança do software do Bitcoin com testes, pesquisa de vulnerabilidades e ferramentas de código aberto.",
+                "mission": "Investigamos vulnerabilidades, testamos premissas críticas e aumentamos a confiança no software do qual o Bitcoin depende.",
+                "focus1": "Fuzzing e testes diferenciais",
+                "focus2": "Revisão de segurança e pesquisa de vulnerabilidades",
+                "focus3": "Testes de mutação",
+                "focus4": "Ferramentas de segurança com apoio de IA"
+            },
+            "protocol": {
+                "title": "Protocolo e infraestrutura",
+                "desc": "Avançamos o Bitcoin Core, o software modular, as interfaces de validação e a verificação independente.",
+                "mission": "Fortalecemos a infraestrutura do protocolo para que mais pessoas e equipes possam operar, verificar, investigar e desenvolver sobre o Bitcoin com autonomia.",
+                "focus1": "Contribuições ao Bitcoin Core",
+                "focus2": "IPC e interfaces do kernel",
+                "focus3": "Arquiteturas de nós acessíveis",
+                "focus4": "Especificações e validação"
+            },
+            "network": {
+                "title": "Rede e privacidade",
+                "desc": "Estudamos o comportamento da rede Bitcoin, a confiabilidade da infraestrutura e a privacidade das transações.",
+                "mission": "Desenvolvemos métodos empíricos e ferramentas para entender como a rede Bitcoin se comporta na prática e que informações a atividade on-chain expõe.",
+                "focus1": "Monitoramento e observação de pares",
+                "focus2": "Confiabilidade da rede e dos serviços",
+                "focus3": "Análise de transações",
+                "focus4": "Medição de privacidade"
+            },
+            "quantum": {
+                "title": "Segurança pós-quântica",
+                "desc": "Conectamos a pesquisa em criptografia à engenharia do Bitcoin e à sua resiliência de longo prazo.",
+                "mission": "Investigamos abordagens criptográficas pós-quânticas e os compromissos de engenharia envolvidos na preparação do Bitcoin para ameaças futuras.",
+                "focus1": "Assinaturas baseadas em hash",
+                "focus2": "Estado de assinatura das carteiras",
+                "focus3": "Estratégias de migração",
+                "focus4": "Benchmarks de custo e viabilidade"
+            }
+        },
+        "projects": {
+            "fuzzing": {
+                "type": "Ferramentas de código aberto",
+                "title": "Infraestrutura de fuzzing do Bitcoin",
+                "desc": "Métodos de fuzzing, harnesses de teste e infraestrutura para examinar sistematicamente o software do Bitcoin."
+            },
+            "mutation": {
+                "type": "Métodos de teste",
+                "title": "Testes de mutação",
+                "desc": "Avaliamos a eficácia dos testes do Bitcoin Core e identificamos lacunas na cobertura de comportamentos relevantes."
+            },
+            "ai": {
+                "type": "Pesquisa e engenharia",
+                "title": "Pesquisa em segurança com apoio de IA",
+                "desc": "Avaliamos em que situações ferramentas de IA melhoram investigações de segurança, revisões e fluxos de verificação."
+            },
+            "ipc": {
+                "type": "Desenvolvimento",
+                "title": "IPC do Bitcoin Core",
+                "desc": "Criamos e avaliamos interfaces que disponibilizam funcionalidades do Bitcoin Core a outros softwares."
+            },
+            "floresta": {
+                "type": "Infraestrutura",
+                "title": "Floresta",
+                "desc": "Exploramos arquiteturas de nós Bitcoin acessíveis, com baixo consumo de recursos e voltadas à verificação independente."
+            },
+            "validation": {
+                "type": "Engenharia de protocolo",
+                "title": "Validação e modularidade",
+                "desc": "Contribuições e experimentos com interfaces do kernel, APIs de validação e arquitetura de software."
+            },
+            "observation": {
+                "type": "Medição",
+                "title": "Observação da rede",
+                "desc": "Ferramentas e experimentos para investigar o comportamento da rede, anomalias e os limites das inferências de observadores."
+            },
+            "clustering": {
+                "type": "Pesquisa",
+                "title": "Heurísticas de agrupamento",
+                "desc": "Testamos premissas da análise de transações, associações falsas e incertezas em agrupamentos."
+            },
+            "privacy": {
+                "type": "Pesquisa aplicada",
+                "title": "Privacidade ao longo do tempo",
+                "desc": "Investigamos como transações posteriores e o comportamento das carteiras podem enfraquecer propriedades de privacidade."
+            },
+            "signing": {
+                "type": "Linha de pesquisa",
+                "title": "Gerenciamento do estado de assinatura",
+                "desc": "Investigamos como manter o estado de assinatura das carteiras seguro diante de falhas, backups, dispositivos simultâneos e recuperação."
+            },
+            "devices": {
+                "type": "Linha de pesquisa",
+                "title": "Benchmarks em dispositivos com recursos limitados",
+                "desc": "Medimos esquemas de assinatura pós-quântica em hardware relevante para o uso independente do Bitcoin."
+            },
+            "aggregation": {
+                "type": "Linha de pesquisa",
+                "title": "Viabilidade da agregação de assinaturas",
+                "desc": "Analisamos os compromissos de recursos e segurança na verificação e agregação baseadas em provas."
+            }
+        },
+        "call": {
+            "title": "Chamada aberta de pesquisa da Vinteum",
+            "desc": "Convidamos estudantes e futuros estudantes de graduação, mestrado e doutorado em universidades brasileiras a propor pesquisas que fortaleçam a resiliência técnica do Bitcoin.",
+            "apply": "Apresente uma proposta de pesquisa",
+            "browse": "Explore ideias de pesquisa",
+            "levelLabel": "Nível acadêmico",
+            "level": "Graduação, mestrado e doutorado",
+            "levelDesc": "Bolsas de pesquisa vinculadas a programas acadêmicos.",
+            "whoLabel": "Quem pode se candidatar",
+            "who": "Estudantes de universidades brasileiras",
+            "whoDesc": "Quem pretende se matricular também pode se candidatar.",
+            "windowLabel": "Período de inscrição",
+            "window": "Aberto o ano todo",
+            "windowDesc": "Avaliamos propostas continuamente.",
+            "enrollmentTitle": "Requisito de matrícula.",
+            "enrollmentDesc": "Quem ainda não está matriculado pode enviar uma proposta. A concessão da bolsa exige matrícula confirmada em um programa elegível de graduação, mestrado ou doutorado em uma universidade brasileira.",
+            "supervisionTitle": "Orientação da pesquisa.",
+            "supervisionDesc": "A Vinteum oferece orientação técnica e apoio ao longo do projeto. Cada estudante também precisa de orientação acadêmica na própria universidade.",
+            "agenda": "Agenda de pesquisa",
+            "agendaDesc": "Nossos interesses conectam a engenharia do Bitcoin a sistemas abertos, verificação independente, privacidade e resiliência técnica. Acolhemos abordagens alternativas, propostas que combinem áreas e novas perguntas.",
+            "ideas": "Ideias de pesquisa",
+            "ideasDesc": "Conheça as perguntas sugeridas por nossas unidades técnicas e nosso programa de pesquisa. Expanda um tema para explorar a pergunta, possíveis abordagens e contribuições.",
+            "search": "Busque ideias, métodos e perguntas…",
+            "filters": "Filtrar por área de pesquisa",
+            "all": "Todas",
+            "security": "Segurança",
+            "protocol": "Protocolo",
+            "network": "Rede",
+            "quantum": "Pós-quântica",
+            "empty": "Nenhuma ideia corresponde aos filtros. Tente outra busca ou área de pesquisa.",
+            "question": "Pergunta de pesquisa",
+            "approach": "Possíveis abordagens",
+            "contribution": "Contribuição em potencial",
+            "ideaLink": "Link para esta ideia",
+            "proposal": "Elabore uma proposta",
+            "how": "Como se candidatar",
+            "howDesc": "As inscrições ficam abertas o ano todo. Você pode propor uma pergunta própria.",
+            "step1": {
+                "title": "Encontre uma pergunta",
+                "desc": "Leia os temas sugeridos, revise trabalhos anteriores e identifique uma pergunta relevante para o Bitcoin."
+            },
+            "step2": {
+                "title": "Defina uma abordagem",
+                "desc": "Descreva a importância do problema, possíveis métodos, resultados esperados e o apoio de que você pode precisar."
+            },
+            "step3": {
+                "title": "Envie uma proposta",
+                "desc": "A concessão de bolsas depende do alinhamento com a agenda de pesquisa, dos recursos disponíveis e da confirmação da matrícula."
+            },
+            "finalTitle": "Participe da chamada aberta de pesquisa",
+            "finalDesc": "Aberta a estudantes e futuros estudantes de universidades brasileiras.",
+            "finalButton": "Inicie sua candidatura",
+            "preview": "Prévia da candidatura. Você pode explorar o formulário enquanto o envio está indisponível.",
+            "suggestIdea": "Desenvolvedores com experiência em Bitcoin podem entrar em contato com a Vinteum para sugerir uma ideia de pesquisa."
+        },
+        "application": {
+            "label": "Prévia da candidatura",
+            "title": "Proponha uma linha de pesquisa",
+            "desc": "Explore a prévia da candidatura. Os dados preenchidos ficam nesta janela até você fechá-la.",
+            "close": "Fechar candidatura",
+            "level": "Nível acadêmico",
+            "undergrad": "Pesquisa de graduação",
+            "masters": "Mestrado",
+            "phd": "Doutorado",
+            "status": "Situação acadêmica",
+            "enrolled": "Já tenho matrícula",
+            "prospective": "Pretendo me matricular",
+            "university": "Universidade no Brasil",
+            "universityHint": "Nome da universidade atual ou pretendida",
+            "topic": "Tema de pesquisa",
+            "own": "Minha própria linha de pesquisa",
+            "questionHint": "Resuma a pergunta que você quer investigar…",
+            "note": "Você pode se candidatar antes da matrícula. O pagamento da bolsa exige comprovação de matrícula em uma universidade brasileira elegível. Cada estudante também precisa de orientação acadêmica na própria universidade.",
+            "next": "Ver a próxima etapa",
+            "nextDesc": "A próxima etapa incluiria a verificação de elegibilidade e o envio da proposta. Seus dados continuam nesta prévia, e o envio está indisponível.",
+            "required": "Preencha este campo para continuar."
+        },
+        "ideas": {
+            "differential-testing": {
+                "title": "Testes diferenciais entre implementações",
+                "question": "Como a geração de entradas e o desenho dos oráculos de teste afetam a capacidade de identificar diferenças relevantes entre implementações?",
+                "approach": "Escolha um alvo existente, como avaliação de scripts ou parsing. Compare duas implementações com flags e versões explicitamente alinhadas. Reproduza casos conhecidos e classifique discrepâncias. Avalie um gerador estruturado de entradas ou um método de classificação de divergências em relação a uma linha de base. Distinga diferenças intencionais, erros no harness e defeitos de implementação.",
+                "contribution": "Um harness reutilizável, casos de teste minimizados e evidências comparativas. A concordância entre implementações demonstra consistência sem comprovar correção."
+            },
+            "fuzzing-coverage": {
+                "title": "Avaliação de fuzzing além da cobertura bruta",
+                "question": "Que estratégias de composição do corpus exercitam comportamentos relevantes que a cobertura bruta pode deixar de distinguir?"
+            },
+            "ai-assisted-review": {
+                "title": "Análise de segurança, pesquisa de vulnerabilidades e revisão de código com apoio de IA",
+                "question": "Em que condições análises de segurança e revisões de código com apoio de IA ajudam a identificar defeitos reprodutíveis, melhorar a revisão ou orientar novos testes? Como os benefícios se comparam ao custo financeiro e ao esforço humano para verificar os resultados?"
+            },
+            "constrained-verification": {
+                "title": "Verificação independente em hardware com recursos limitados",
+                "question": "Quais restrições de recursos limitam a verificação em arquiteturas de nós e cargas de trabalho definidas?"
+            },
+            "ipc-observation": {
+                "title": "Observação confiável por IPC",
+                "question": "Como um nó pode expor observações úteis sem sobrecarga excessiva, perda de eventos ou forte acoplamento a detalhes internos?"
+            },
+            "validation-apis": {
+                "title": "APIs de validação reutilizáveis e limites de falha",
+                "question": "Quais escolhas de API e ciclo de vida facilitam os testes e a integração confiável ao reutilizar um motor de consenso?"
+            },
+            "protocol-invariants": {
+                "title": "Especificações executáveis e invariantes do protocolo",
+                "question": "Extrair invariantes de uma especificação de escopo delimitado pode revelar ambiguidades e melhorar os testes de conformidade?"
+            },
+            "peer-observation": {
+                "title": "Viés e representatividade na observação de pares",
+                "question": "Como os pontos de observação, a seleção de pares e a configuração dos nós afetam as medições do comportamento da rede?"
+            },
+            "electrum-reliability": {
+                "title": "Confiabilidade e correção dos serviços Electrum",
+                "question": "Com que frequência os serviços avaliados retornam resultados desatualizados, inconsistentes ou incompletos sob cargas de trabalho definidas?"
+            },
+            "clustering-uncertainty": {
+                "title": "Erro e incerteza em heurísticas de agrupamento",
+                "question": "Em que condições heurísticas de transações produzem associações falsas ou deixam de recuperar relações conhecidas?"
+            },
+            "privacy-over-time": {
+                "title": "Degradação da privacidade ao longo do tempo",
+                "question": "Como transações posteriores e características identificáveis das carteiras reduzem a ambiguidade criada por transações colaborativas?"
+            },
+            "signing-state": {
+                "title": "Estado de assinatura em falhas e recuperação",
+                "question": "Como uma carteira pode gerenciar o estado de assinatura diante de falhas, backups, dispositivos simultâneos e recuperação sem reutilização insegura?"
+            },
+            "hash-based-signatures": {
+                "title": "Assinaturas baseadas em hash em dispositivos com recursos limitados",
+                "question": "Quais gargalos predominam na assinatura e na verificação em dispositivos relevantes para o uso acessível do Bitcoin?"
+            },
+            "proof-based-aggregation": {
+                "title": "Viabilidade da agregação de assinaturas baseada em provas",
+                "question": "Sob premissas explícitas, verificar assinaturas em lote ou provar sua verificação pode oferecer um compromisso de custos útil para o Bitcoin?"
+            }
+        }
+    }
 }

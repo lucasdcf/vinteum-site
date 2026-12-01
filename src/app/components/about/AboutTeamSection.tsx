@@ -20,7 +20,7 @@ export function AboutTeamSection() {
     const { scrollRef, activeIndex, handleScroll, scrollToIndex } = useScrollCarousel("[data-mc]");
 
     return (
-        <section className="relative w-full py-12 md:py-28 overflow-hidden">
+        <section id="team" className="relative w-full scroll-mt-16 py-12 md:py-28 overflow-hidden">
             {/* Header */}
             <div className="max-w-7xl mx-auto px-8 md:px-14 lg:px-20 mb-14">
                 <div className="flex flex-col items-center text-center gap-5">

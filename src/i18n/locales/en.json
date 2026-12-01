@@ -15,6 +15,16 @@
         "text": "Vinteum exists to help make that vision a reality. We're a non-profit Bitcoin research and development center focused on supporting developers in Brazil. We train, mentor, and fund contributors to work on Bitcoin Core, the Lightning Network, and other critical infrastructure — growing a Bitcoin builder community from the ground up and creating a sustainable pipeline of open-source contributors for the future."
     },
     "menu": {
+        "research": "R&D",
+        "funding": "Funding",
+        "researchItems": {
+            "overview": "Research & Development",
+            "call": "Vinteum Open Research Call",
+            "security": "Security & Testing",
+            "protocol": "Protocol & Infrastructure",
+            "network": "Network & Privacy",
+            "quantum": "Post-Quantum Security"
+        },
         "close": "close",
         "home": "Home",
         "about": "About",
@@ -803,5 +813,325 @@
       "whatsapp": "Chat on WhatsApp",
       "whatsappMessage": "Hi! I learned about Vinteum at Oranje Summit and would like to know how to support your work.",
       "donate": "Make a donation"
-  }
+  },
+    "research": {
+        "landing": {
+            "titleStart": "Advancing",
+            "titleAccent": "Bitcoin",
+            "titleEnd": "research & development",
+            "openCall": "Open Research Call",
+            "title": "Advancing Bitcoin research & development",
+            "desc": "We combine sustained engineering work with research to strengthen Bitcoin’s security, infrastructure, privacy, and long-term resilience.",
+            "support": "How we support contributors",
+            "unitsLabel": "Technical units",
+            "unitsTitle": "Sustained technical work",
+            "unitsDesc": "Our units bring contributors together around sustained technical mandates and shared priorities. Research is integrated across their work.",
+            "unitLink": "Explore unit",
+            "program": "Research program",
+            "programTitle": "Research across disciplines",
+            "quantumTitle": "Preparing Bitcoin for what comes next.",
+            "quantumDesc": "A research program connecting academic cryptography with Bitcoin engineering. Explore questions about signature schemes, wallet state, migration, and practical constraints.",
+            "quantumLink": "Explore research program",
+            "diagramLabel": "Research as a cross-cutting capability",
+            "diagramTitle": "Research informs development.",
+            "diagramDesc": "Research helps our technical units formulate questions, evaluate trade-offs, design experiments, and connect to academic expertise. Engineering provides realistic problems, implementations, and reproducible evidence.",
+            "research": "Research",
+            "methods": "Methods · questions · experiments · academic connections",
+            "workTitle": "What we build",
+            "workDesc": "Selected examples of our ongoing technical work. Each area page presents its projects, methods, and contributions in greater context.",
+            "workLink": "Explore work",
+            "callTitle": "Have a research question?",
+            "callDesc": "Students at Brazilian universities, including future students, can submit proposals year-round.",
+            "callLink": "Explore Open Research Call"
+        },
+        "unit": {
+            "peopleFallbackDesc": "Meet the people behind Vinteum’s research and engineering.",
+            "label": "Technical unit",
+            "focus": "What we work on",
+            "shared": "Our work can lead to software, prototypes, reviews, benchmarks, methods, and research results. These activities inform one another across research and development.",
+            "work": "Selected work",
+            "workDesc": "Explore projects and technical directions, with references where available.",
+            "people": "People",
+            "peopleDesc": "Find team members, fellows, grantees, and collaborators in Vinteum’s contributor directory.",
+            "peopleLink": "Explore People",
+            "peopleFallback": "Meet the Vinteum team",
+            "collaboration": "Academic collaborations",
+            "collabDesc": "Academic collaborations in the post-quantum research program.",
+            "brazil": "Brazil",
+            "reference": "View project"
+        },
+        "institutions": {
+            "usp": {
+                "title": "University of São Paulo",
+                "desc": "Researchers collaborating on post-quantum cryptography and its practical implications for Bitcoin."
+            },
+            "unicamp": {
+                "title": "University of Campinas",
+                "desc": "Academic collaboration connecting cryptographic research, evaluation, and Bitcoin engineering."
+            }
+        },
+        "funding": {
+            "titleStart": "Supporting Bitcoin",
+            "titleAccent": "contributors.",
+            "title": "Supporting Bitcoin contributors.",
+            "desc": "We fund open-source contributors and academic researchers through different forms of support, shaped by their goals and our technical priorities.",
+            "paths": "Funding paths",
+            "pathsDesc": "Fellowships, Grants, and Research Scholarships serve related but distinct purposes.",
+            "fellowship": {
+                "title": "Fellowships",
+                "desc": "Time and support for emerging contributors to explore Bitcoin open-source development, build technical judgment, find collaborators, and develop a track record.",
+                "more": "We help fellows position themselves for longer-term opportunities across the ecosystem, including external grants.",
+                "cta": "Apply for a fellowship"
+            },
+            "grants": {
+                "title": "Grants",
+                "desc": "Longer-term funding for open-source contributors working together on a shared Bitcoin research and development agenda.",
+                "more": "Grantees set priorities together, review each other’s work, and collaborate across projects.",
+                "cta": "Explore the Grants Program"
+            },
+            "scholarships": {
+                "title": "Research scholarships",
+                "desc": "Support for undergraduate, master’s, and PhD research at Brazilian universities in areas connected to Vinteum’s R&D agenda.",
+                "more": "Students can apply before enrollment. Scholarships are conditional on confirmed enrollment in an eligible academic program.",
+                "cta": "Explore Open Research Call"
+            }
+        },
+        "areas": {
+            "security": {
+                "title": "Security & Testing",
+                "desc": "Improving Bitcoin software security through testing, vulnerability research, and open-source tooling.",
+                "mission": "Investigate vulnerabilities, test critical assumptions, and improve confidence in software that Bitcoin depends on.",
+                "focus1": "Fuzzing & differential testing",
+                "focus2": "Security review & vulnerability research",
+                "focus3": "Mutation testing",
+                "focus4": "AI-assisted security tools"
+            },
+            "protocol": {
+                "title": "Protocol & Infrastructure",
+                "desc": "Advancing Bitcoin Core, modular software, validation interfaces, and independent verification.",
+                "mission": "Strengthen protocol infrastructure so more people and teams can independently run, verify, investigate, and build on Bitcoin.",
+                "focus1": "Bitcoin Core contributions",
+                "focus2": "IPC & kernel interfaces",
+                "focus3": "Accessible node architectures",
+                "focus4": "Specifications & validation"
+            },
+            "network": {
+                "title": "Network & Privacy",
+                "desc": "Understanding Bitcoin network behavior, infrastructure reliability, and transaction privacy.",
+                "mission": "Develop empirical methods and tools to understand Bitcoin’s real-world network behavior and the information exposed by on-chain activity.",
+                "focus1": "Peer monitoring & observation",
+                "focus2": "Network and service reliability",
+                "focus3": "Transaction analysis",
+                "focus4": "Privacy measurement"
+            },
+            "quantum": {
+                "title": "Post-Quantum Security",
+                "desc": "Connecting cryptography research with practical Bitcoin engineering and long-term resilience.",
+                "mission": "Investigate post-quantum cryptographic approaches and the engineering trade-offs involved in preparing Bitcoin for future threats.",
+                "focus1": "Hash-based signatures",
+                "focus2": "Wallet signing state",
+                "focus3": "Migration strategies",
+                "focus4": "Cost and feasibility benchmarks"
+            }
+        },
+        "projects": {
+            "fuzzing": {
+                "type": "Open-source tooling",
+                "title": "Bitcoin fuzzing infrastructure",
+                "desc": "Fuzzing methods, test harnesses, and infrastructure to systematically examine Bitcoin software."
+            },
+            "mutation": {
+                "type": "Testing methods",
+                "title": "Mutation Testing",
+                "desc": "Evaluating the effectiveness of Bitcoin Core tests and identifying gaps in coverage of meaningful behavior."
+            },
+            "ai": {
+                "type": "Research & engineering",
+                "title": "AI-assisted security research",
+                "desc": "Evaluating where AI tools improve security investigations, review, and verification workflows."
+            },
+            "ipc": {
+                "type": "Development",
+                "title": "Bitcoin Core IPC",
+                "desc": "Creating and evaluating interfaces that make Bitcoin Core functionality available to other software."
+            },
+            "floresta": {
+                "type": "Infrastructure",
+                "title": "Floresta",
+                "desc": "Exploring accessible, resource-conscious Bitcoin node architecture and independent verification."
+            },
+            "validation": {
+                "type": "Protocol engineering",
+                "title": "Validation & modularity",
+                "desc": "Contributions and experiments around kernel interfaces, validation APIs, and software architecture."
+            },
+            "observation": {
+                "type": "Measurement",
+                "title": "Network observation",
+                "desc": "Tools and experiments to investigate network behavior, anomalies, and the limits of what observers can infer."
+            },
+            "clustering": {
+                "type": "Research",
+                "title": "Clustering heuristics",
+                "desc": "Testing transaction-analysis assumptions, false associations, and uncertainties in clustering."
+            },
+            "privacy": {
+                "type": "Applied research",
+                "title": "Privacy over time",
+                "desc": "Investigating how later transactions and wallet behavior can weaken privacy properties."
+            },
+            "signing": {
+                "type": "Research direction",
+                "title": "Signing-state management",
+                "desc": "Investigating safe wallet signing state through failures, backups, concurrent devices, and recovery."
+            },
+            "devices": {
+                "type": "Research direction",
+                "title": "Constrained-device benchmarks",
+                "desc": "Measuring post-quantum signature schemes on hardware relevant to independent Bitcoin use."
+            },
+            "aggregation": {
+                "type": "Research direction",
+                "title": "Signature aggregation feasibility",
+                "desc": "Examining the resource and security trade-offs in proof-based verification and aggregation."
+            }
+        },
+        "call": {
+            "title": "Vinteum Open Research Call",
+            "desc": "We invite undergraduate, master’s, and PhD students at Brazilian universities, including prospective students, to propose research that strengthens Bitcoin’s technical resilience.",
+            "apply": "Apply with a research proposal",
+            "browse": "Explore research ideas",
+            "levelLabel": "Academic level",
+            "level": "Undergraduate, Master’s & PhD",
+            "levelDesc": "Research scholarships connected to academic programs.",
+            "whoLabel": "Who can apply",
+            "who": "Students at Brazilian universities",
+            "whoDesc": "Students planning to enroll are also welcome to apply.",
+            "windowLabel": "Application window",
+            "window": "Open year-round",
+            "windowDesc": "We review proposals on a rolling basis.",
+            "enrollmentTitle": "Enrollment requirement.",
+            "enrollmentDesc": "Applicants who are not yet enrolled may submit a proposal. Scholarship funding requires confirmed enrollment in an eligible undergraduate, master’s, or PhD program at a Brazilian university.",
+            "supervisionTitle": "Research supervision.",
+            "supervisionDesc": "Vinteum provides technical guidance and support throughout the project. Each student also needs an academic advisor at their university.",
+            "agenda": "Research agenda",
+            "agendaDesc": "Our interests connect Bitcoin engineering with open systems, independent verification, privacy, and technical resilience. We welcome alternative approaches, proposals that combine areas, and new questions.",
+            "ideas": "Research ideas",
+            "ideasDesc": "Browse suggested questions from our technical units and research program. Expand any topic to explore the question, possible approaches, and potential contribution.",
+            "search": "Search ideas, methods, and questions…",
+            "filters": "Filter by research area",
+            "all": "All",
+            "security": "Security",
+            "protocol": "Protocol",
+            "network": "Network",
+            "quantum": "Post-quantum",
+            "empty": "No ideas match these filters. Try another search or research area.",
+            "question": "Research question",
+            "approach": "Possible approaches",
+            "contribution": "Potential contribution",
+            "ideaLink": "Link to this idea",
+            "proposal": "Develop a proposal",
+            "how": "How to apply",
+            "howDesc": "Applications are open year-round. You can propose a question of your own.",
+            "step1": {
+                "title": "Find a question",
+                "desc": "Read the suggested topics, review existing work, and identify a question relevant to Bitcoin."
+            },
+            "step2": {
+                "title": "Shape an approach",
+                "desc": "Describe why the problem matters, possible methods, expected outputs, and what support you may need."
+            },
+            "step3": {
+                "title": "Submit a proposal",
+                "desc": "Funding depends on alignment, resources, and confirmed enrollment."
+            },
+            "finalTitle": "Apply to the Open Research Call",
+            "finalDesc": "Open to students at, or intending to enter, Brazilian universities.",
+            "finalButton": "Start your application",
+            "preview": "Application preview. You can explore the form while submissions are unavailable.",
+            "suggestIdea": "Bitcoin developers with experience in the field can contact Vinteum to suggest a research idea."
+        },
+        "application": {
+            "label": "Application flow preview",
+            "title": "Propose a research direction",
+            "desc": "Explore the application preview. Your entries stay in this dialog until you close it.",
+            "close": "Close application",
+            "level": "Academic level",
+            "undergrad": "Undergraduate research",
+            "masters": "Master’s",
+            "phd": "PhD",
+            "status": "University status",
+            "enrolled": "Currently enrolled",
+            "prospective": "Planning to enroll",
+            "university": "University in Brazil",
+            "universityHint": "Name of university or intended institution",
+            "topic": "Research topic",
+            "own": "My own research direction",
+            "questionHint": "Summarize the question you would like to investigate…",
+            "note": "Applicants may apply before enrollment. Scholarship payments require proof of enrollment at an eligible Brazilian university. Each student also needs an academic advisor at their university.",
+            "next": "Preview next step",
+            "nextDesc": "The next step would check eligibility and accept a research proposal. Your entries are still in this preview, and submissions are unavailable.",
+            "required": "Complete this field to continue."
+        },
+        "ideas": {
+            "differential-testing": {
+                "title": "Differential testing across implementations",
+                "question": "How do input generation and test-oracle design affect the ability to identify meaningful differences between implementations?",
+                "approach": "Choose one existing target, such as script evaluation or parsing. Compare two implementations with explicitly aligned flags and versions. Reproduce known cases and classify discrepancies. Evaluate a structured input generator or a method for classifying divergences against a baseline. Separate intentional differences, harness errors, and implementation defects.",
+                "contribution": "A reusable harness, minimized test cases, and comparative evidence. Agreement between implementations demonstrates consistency without proving correctness."
+            },
+            "fuzzing-coverage": {
+                "title": "Evaluating fuzzing beyond raw coverage",
+                "question": "Which corpus strategies exercise meaningful behaviors that raw coverage alone may fail to distinguish?"
+            },
+            "ai-assisted-review": {
+                "title": "AI-assisted security scans, vulnerability research, and code review",
+                "question": "Under which conditions do AI-assisted security scans and code-review workflows help identify reproducible defects, improve review, or guide further testing? How do their benefits compare with their financial cost and the human effort needed to verify findings?"
+            },
+            "constrained-verification": {
+                "title": "Independent verification on constrained hardware",
+                "question": "Which resource constraints limit verification under defined node architectures and workloads?"
+            },
+            "ipc-observation": {
+                "title": "Reliable observation through IPC",
+                "question": "How can a node expose useful observations without excessive overhead, event loss, or tight coupling to internals?"
+            },
+            "validation-apis": {
+                "title": "Reusable validation APIs and failure boundaries",
+                "question": "Which API and lifecycle choices make reuse of a consensus engine easier to test and integrate reliably?"
+            },
+            "protocol-invariants": {
+                "title": "Executable specifications and protocol invariants",
+                "question": "Can extracting invariants from a bounded specification reveal ambiguity and improve conformance testing?"
+            },
+            "peer-observation": {
+                "title": "Bias and representativeness in peer observation",
+                "question": "How do vantage points, peer selection, and node configurations affect measurements of network behavior?"
+            },
+            "electrum-reliability": {
+                "title": "Electrum service reliability and correctness",
+                "question": "How frequently do tested services return stale, inconsistent, or incomplete results under defined workloads?"
+            },
+            "clustering-uncertainty": {
+                "title": "Error and uncertainty in clustering heuristics",
+                "question": "Under which conditions do transaction heuristics produce false associations or fail to recover known relationships?"
+            },
+            "privacy-over-time": {
+                "title": "Privacy degradation over time",
+                "question": "How do later transactions and wallet fingerprints reduce ambiguity created by collaborative transactions?"
+            },
+            "signing-state": {
+                "title": "Signing state under failures and recovery",
+                "question": "How can a wallet manage signing state across crashes, backups, concurrent devices, and recovery without unsafe reuse?"
+            },
+            "hash-based-signatures": {
+                "title": "Hash-based signatures on constrained devices",
+                "question": "Which bottlenecks dominate signing and verification on devices relevant to accessible Bitcoin use?"
+            },
+            "proof-based-aggregation": {
+                "title": "Feasibility of proof-based signature aggregation",
+                "question": "Under explicit assumptions, can batching or proving signature verification offer a useful cost trade-off for Bitcoin?"
+            }
+        }
+    }
 }
