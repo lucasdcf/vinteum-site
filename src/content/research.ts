@@ -15,6 +15,8 @@ export const selectedWork = [
     ["fuzzing", "security"], ["mutation", "security"], ["ipc", "protocol"], ["observation", "network"],
 ] as const;
 export const projectLinks: Partial<Record<Project, string>> = {
+    fuzzing: "https://github.com/bitcoinfuzz/bitcoinfuzz",
+    mutation: "https://github.com/brunoerg/bcore-mutation",
     floresta: "https://github.com/getfloresta/Floresta",
     ipc: "https://github.com/bitcoin/bitcoin/tree/master/src/ipc",
 };
